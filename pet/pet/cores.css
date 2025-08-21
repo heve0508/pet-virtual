@@ -1,0 +1,81 @@
+body {
+  background-color: #f7e0f7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #d102c0;
+}
+
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.cor {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  filter: brightness(1.2); /* Increased brightness for better visibility */
+}
+
+#verde {
+  background-color: #00cc00; /* Lighter green for better visibility */
+}
+
+#vermelho {
+  background-color: #ff3333; /* Lighter red */
+}
+
+#amarelo {
+  background-color: #ffff66; /* Lighter yellow */
+}
+
+#azul {
+  background-color: #3333ff; /* Lighter blue */
+}
+
+.ativa {
+  filter: brightness(1.8); /* Increased active state brightness */
+}
+
+#iniciar-jogo {
+  background-color: #ff00ea;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+#iniciar-jogo:hover {
+  background-color: #b300aa;
+}
+
+#status {
+  color: #d102c0;
+  font-size: 1.2em;
+}
+
+#back-to-pet {
+  background-color: #ff00ea;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#back-to-pet:hover {
+  background-color: #b300aa;
+}
